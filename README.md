@@ -34,22 +34,22 @@ enterprise solution architecture and technical team leadership.
 <h2 align="center">🏆 Certifications</h2>
 
 <!-- CERTS:START -->
-<h3 align="center">🏆 16x Certified — 12 AWS + 4 Oracle</h3>
-<p align="center"><em>Pursuing the AWS Golden Jacket (12/13 AWS — 1 remaining)</em></p>
+<h3 align="center">🏆 17x Certified — 13 AWS + 4 Oracle</h3>
+<p align="center"><em>Pursuing the AWS Golden Jacket (13/13 AWS — Golden Jacket complete! 🎉)</em></p>
 
 <p align="center">
   <a href="https://www.credly.com/users/nicolasmatos/badges" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/AWS%20Certified-12x-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="12x AWS Certified">
+    <img src="https://img.shields.io/badge/AWS%20Certified-13x-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="13x AWS Certified">
   </a>
   <a href="https://www.credly.com/users/nicolasmatos/badges" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Oracle%20Cloud-4x-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="4x Oracle Cloud Certified">
   </a>
   <a href="https://www.credly.com/users/nicolasmatos/badges" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Golden%20Jacket-12%2F13-FBBF24?style=for-the-badge&logo=amazonwebservices&logoColor=78350F" alt="Golden Jacket 12/13 AWS">
+    <img src="https://img.shields.io/badge/Golden%20Jacket-13%2F13-FBBF24?style=for-the-badge&logo=amazonwebservices&logoColor=78350F" alt="Golden Jacket 13/13 AWS">
   </a>
 </p>
 <p align="center">
-  <sub>AWS: 2 Professional · 2 Specialty · 6 Associate · 2 Foundational&nbsp;&nbsp;|&nbsp;&nbsp;Oracle Cloud: 4 certifications</sub>
+  <sub>AWS: 3 Professional · 2 Specialty · 6 Associate · 2 Foundational&nbsp;&nbsp;|&nbsp;&nbsp;Oracle Cloud: 4 certifications</sub>
 </p>
 <p align="center">
   <a href="https://www.credly.com/users/nicolasmatos/badges" target="_blank" rel="noopener noreferrer">
